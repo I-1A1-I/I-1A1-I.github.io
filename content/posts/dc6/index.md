@@ -104,7 +104,7 @@ sarah
 Kali 上监听：
 
 ```bash
-nc -lvnp 2333
+nc -lvvp 2333
 ```
 
 收到 `www-data` 的 shell：

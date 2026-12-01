@@ -361,7 +361,11 @@ root
 
 ![45.png](45.png)
 
-最后在 `/root` 下找到 flag。
+最后在 `/root` 下找到 `theflag.txt`：
+
+![46.png](46.png)
+
+Flag 内容是 `NICE WORK!!!`，同时还有 DC 系列的结束感谢。
 
 ## 总结
 

@@ -150,7 +150,7 @@ suid和sudo均没有比其他账号更多的内容
 
 在/root下找到flag
 
-![45.png](../content/posts/dc9/45.png)
+![46.png](../content/posts/dc9/46.png)
 
 
 

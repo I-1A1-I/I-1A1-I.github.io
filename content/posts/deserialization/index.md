@@ -1,6 +1,6 @@
 +++
 title = "PortSwigger 反序列化 Labs 通关笔记"
-date = 2026-12-13T00:45:00+08:00
+date = 2026-12-13T00:25:00+08:00
 draft = false
 tags = ["反序列化", "PortSwigger", "Web安全"]
 categories = ["渗透测试"]

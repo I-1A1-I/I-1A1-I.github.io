@@ -87,11 +87,11 @@ TocOpen = false
 
 ![11.png](11.png)
 
-多次尝试后发现，黑名单只过滤了小写形式的 `admin`。把路径改成 `Admin`，也就是 `http://localhost/Admin`，就返回了管理员页面：
+多次尝试后发现，黑名单只过滤了小写形式的 `localhost` 和 `admin`。把 `localhost` 的最后一个字母改成大写 `T`，同时把 `admin` 改成 `Admin`，也就是 `http://localhosT/Admin`，就返回了管理员页面：
 
 ![12.png](12.png)
 
-接着把请求改成 `http://localhost/Admin/Delete?username=carlos`，返回 `302`，用户删除成功：
+接着把请求改成 `http://localhosT/Admin/Delete?username=carlos`，返回 `302`，用户删除成功：
 
 ![13.png](13.png)
 

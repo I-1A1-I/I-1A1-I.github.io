@@ -183,9 +183,9 @@ TocOpen = false
 
 结合题目和提示，这题需要利用条件竞争。题目给出的代码会先把上传文件通过 `move_uploaded_file` 移动到 `avatars/test.php`，之后才执行 `checkViruses` 和 `checkFileType` 检查；如果校验失败，才调用 `unlink` 删除文件。
 
-因此竞争窗口不是“重命名前”，而是**文件已经移动到 Web 可访问目录之后、检查并删除之前**。只要在这个窗口内访问 `avatars/test.php`，就有机会读到 payload 输出。
+竞争窗口在**文件已经移动到 Web 可访问目录之后、检查并删除之前**。只要在这个窗口内访问 `avatars/test.php`，就有机会读到 payload 输出。
 
-为了便于重复尝试，使用一个不断请求目标路径的脚本。
+出于方便以及后续复用，这里使用 AI 生成一个不断尝试的脚本。
 
 ![36.png](36.png)
 
